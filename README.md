@@ -62,7 +62,7 @@ The included sample PDF can be used to try the project. Scanned PDFs without a t
 
 ```bash
 git clone https://github.com/khayati628/rag-pdf-qna
-cd rag-pdf-qa
+cd rag-pdf-qna
 python -m venv .venv
 ```
 
